@@ -1,0 +1,39 @@
+{
+  "name": "tivokit-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP Server for live B2B ATS hiring signals (Greenhouse/Lever/Ashby), Sitemap/llms.txt AI-readiness audits, and SaaS security posture scans.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "tivokit-mcp-server": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ats",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "llms-txt",
+    "sitemap",
+    "security-posture",
+    "b2b"
+  ],
+  "author": "TivoKit <dev@tivokit.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-tivokit/tivokit-mcp-server.git"
+  },
+  "homepage": "https://www.tivokit.com",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
