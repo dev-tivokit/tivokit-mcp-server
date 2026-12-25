@@ -13,10 +13,10 @@ import zlib from "node:zlib";
 
 const SERVER_INFO = {
   name: "tivokit-mcp-server",
-  version: "1.0.0",
+  version: "1.1.0",
 };
 
-const USER_AGENT = "TivoKit-MCP/1.0 (+https://github.com/dev-tivokit/tivokit-mcp-server)";
+const USER_AGENT = "TivoKit-MCP/1.1 (+https://github.com/dev-tivokit/tivokit-mcp-server)";
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended"];
 
 function validatePublicDomain(raw) {
