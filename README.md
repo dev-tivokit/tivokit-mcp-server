@@ -12,6 +12,13 @@ A **zero-dependency Model Context Protocol (MCP) server** giving Claude Desktop,
 | `ai_readiness_audit` | Audits `/robots.txt` AI crawler rules (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), `/llms.txt`, and XML / `.xml.gz` sitemaps | None |
 | `vendor_security_posture_scan` | Inspects HTTPS security headers (`HSTS`, `CSP`, `X-Frame-Options`, `Referrer-Policy`), RFC 9116 `/.well-known/security.txt`, and public Trust Center paths | None |
 
+
+> **Instant Web Audit & Companion Pro Toolkits (No Install Needed):**
+> - **Free Remote Streamable-HTTP MCP Endpoint:** `https://www.tivokit.com/api/public/mcp`
+> - **Free Shareable Domain Security & AI-Readiness Scorecard:** https://www.tivokit.com/audit
+> - **80-Answer SOC 2 / SIG Lite / ISO 27001 CSV Pack (`$1` Early-Adopter Launch · reg. `$19`):** https://www.tivokit.com/packs/vendor-security-answer-library
+> - **Scheduled Multi-Domain Cloud Actors (`$1 / 1,000 results` on Apify Store):** https://apify.com/tivokit
+
 ---
 
 ## Quick Start (Zero Install via `npx`)
