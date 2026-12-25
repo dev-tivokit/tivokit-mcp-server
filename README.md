@@ -16,7 +16,7 @@ A **zero-dependency Model Context Protocol (MCP) server** giving Claude Desktop,
 > **Instant Web Audit & Companion Pro Toolkits (No Install Needed):**
 > - **Free Remote Streamable-HTTP MCP Endpoint:** `https://www.tivokit.com/api/public/mcp`
 > - **Free Shareable Domain Security & AI-Readiness Scorecard:** https://www.tivokit.com/audit
-> - **80-Answer SOC 2 / SIG Lite / ISO 27001 CSV Pack (`$1` Early-Adopter Launch · reg. `$19`):** https://www.tivokit.com/packs/vendor-security-answer-library
+> - **80-Answer SOC 2 / SIG Lite / ISO 27001 CSV Pack (`$9` One-Time Commercial License):** https://www.tivokit.com/packs/vendor-security-answer-library
 > - **Scheduled Multi-Domain Cloud Actors (`$1 / 1,000 results` on Apify Store):** https://apify.com/tivokit
 
 ---
