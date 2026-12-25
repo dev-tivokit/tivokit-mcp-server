@@ -1,6 +1,6 @@
 {
   "name": "tivokit-mcp-server",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency MCP Server for live B2B ATS hiring signals (Greenhouse/Lever/Ashby), Sitemap/llms.txt AI-readiness audits, and SaaS security posture scans.",
   "type": "module",
   "main": "src/index.js",
